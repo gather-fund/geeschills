@@ -2,10 +2,10 @@
 // Both are NEXT_PUBLIC_ because they appear in client components; Next.js inlines them at build
 // time, so each must be read as a literal `process.env.NEXT_PUBLIC_…` expression.
 
-/** Used when NEXT_PUBLIC_WHATSAPP_NUMBER is unset: +233 27 794 6635. */
-export const DEFAULT_WHATSAPP_NUMBER = '233277946635';
-/** Used when NEXT_PUBLIC_CALL_NUMBER is unset: +233 20 226 2120. */
-export const DEFAULT_CALL_NUMBER = '233202262120';
+/** Used when NEXT_PUBLIC_WHATSAPP_NUMBER is unset: +233 25 615 6001. */
+export const DEFAULT_WHATSAPP_NUMBER = '233256156001';
+/** Used when NEXT_PUBLIC_CALL_NUMBER is unset: +233 25 615 6001. */
+export const DEFAULT_CALL_NUMBER = '233256156001';
 
 const GHANA_COUNTRY_CODE = '233';
 const GHANA_NATIONAL_LENGTH = 9;
@@ -13,15 +13,15 @@ const GHANA_NATIONAL_LENGTH = 9;
 const INTERNATIONAL_DIGITS = /^[1-9]\d{6,14}$/;
 
 export type PhoneNumber = {
-  /** Digits only, with country code, as wa.me expects: 233277946635. */
+  /** Digits only, with country code, as wa.me expects: 233256156001. */
   digits: string;
-  /** E.164 form for tel: links and structured data: +233277946635. */
+  /** E.164 form for tel: links and structured data: +233256156001. */
   e164: string;
-  /** Grouped for reading: +233 27 794 6635. */
+  /** Grouped for reading: +233 25 615 6001. */
   display: string;
 };
 
-/** Groups Ghana numbers as +233 27 794 6635; other countries are shown as plain +digits. */
+/** Groups Ghana numbers as +233 25 615 6001; other countries are shown as plain +digits. */
 export function formatPhoneNumber(digits: string): string {
   const national = digits.slice(GHANA_COUNTRY_CODE.length);
   if (!digits.startsWith(GHANA_COUNTRY_CODE) || national.length !== GHANA_NATIONAL_LENGTH) return `+${digits}`;
@@ -39,7 +39,7 @@ export function parsePhoneNumber(name: string, raw: string | undefined, fallback
   const digits = value.replace(/[\s()+-]/g, '');
   const truncatedGhanaNumber = digits.startsWith(GHANA_COUNTRY_CODE) && digits.length !== GHANA_COUNTRY_CODE.length + GHANA_NATIONAL_LENGTH;
   if (!INTERNATIONAL_DIGITS.test(digits) || truncatedGhanaNumber) {
-    throw new Error(`${name} must be an international phone number with country code, e.g. 233277946635; got "${value}".`);
+    throw new Error(`${name} must be an international phone number with country code, e.g. 233256156001; got "${value}".`);
   }
   return { digits, e164: `+${digits}`, display: formatPhoneNumber(digits) };
 }

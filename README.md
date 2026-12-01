@@ -49,4 +49,4 @@ The website promo player uses `public/assets/promo-v8.mp4` (24 seconds, 1080 × 
 
 ## WhatsApp contact
 
-A fixed green “Chat with us” WhatsApp button with the site’s 4px corner radius in the bottom-right corner links to +233 27 794 6635 with a prefilled event enquiry. It appears across the site, respects mobile safe areas and reserves footer space. `NEXT_PUBLIC_WHATSAPP_NUMBER` can override the international number at build time.
+A fixed green “Chat with us” WhatsApp button with the site’s 4px corner radius in the bottom-right corner links to +233 25 615 6001 with a prefilled event enquiry. It appears across the site, respects mobile safe areas and reserves footer space. `NEXT_PUBLIC_WHATSAPP_NUMBER` can override the international number at build time.

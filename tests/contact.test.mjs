@@ -20,8 +20,8 @@ async function loadContact(env = {}) {
 test('numbers fall back to the GEES CHILLS defaults when the variables are unset or blank', async () => {
   for (const env of [{}, { NEXT_PUBLIC_WHATSAPP_NUMBER: '  ', NEXT_PUBLIC_CALL_NUMBER: '' }]) {
     const { contactNumbers } = await loadContact(env);
-    assert.deepEqual(contactNumbers.whatsapp, { digits: '233277946635', e164: '+233277946635', display: '+233 27 794 6635' });
-    assert.deepEqual(contactNumbers.call, { digits: '233202262120', e164: '+233202262120', display: '+233 20 226 2120' });
+    assert.deepEqual(contactNumbers.whatsapp, { digits: '233256156001', e164: '+233256156001', display: '+233 25 615 6001' });
+    assert.deepEqual(contactNumbers.call, { digits: '233256156001', e164: '+233256156001', display: '+233 25 615 6001' });
   }
 });
 
@@ -43,7 +43,7 @@ test('an invalid number fails loudly and names the variable', async () => {
 
 test('formatPhoneNumber only groups complete Ghana numbers', async () => {
   const { formatPhoneNumber } = await loadContact();
-  assert.equal(formatPhoneNumber('233202262120'), '+233 20 226 2120');
+  assert.equal(formatPhoneNumber('233256156001'), '+233 25 615 6001');
   assert.equal(formatPhoneNumber('23320226212'), '+23320226212');
 });
 
@@ -58,6 +58,6 @@ test('phone numbers are only hardcoded in src/lib/contact.ts', () => {
   for (const path of sourceFiles('src').filter(path => path !== join('src', 'lib', 'contact.ts'))) {
     const source = readFileSync(path, 'utf8');
     // International forms only: the Vodafone Cash line in business.ts is a payment detail, not a contact number.
-    assert.doesNotMatch(source, /\+233[\d ]{9,}|233277946635|233202262120|wa\.me\//, `${path} hardcodes a contact number`);
+    assert.doesNotMatch(source, /\+233[\d ]{9,}|233256156001|wa\.me\//, `${path} hardcodes a contact number`);
   }
 });
