@@ -14,8 +14,7 @@ ASSETS = ROOT.parent / 'promo-v9' / 'assets'  # same photos and score as v9
 W, H, FPS, DURATION = 1080, 1920, 30, 24
 INK = (5, 27, 39); BLUE = (0, 174, 222); DEEP = (0, 137, 178); WHITE = (255, 255, 255)
 
-WHATSAPP = 'WHATSAPP 027 794 6635'
-CALLS = 'Calls 020 226 2120'
+CONTACT = 'CALL OR WHATSAPP 025 615 6001'
 WEBSITE = 'geeschills.com'
 
 # Fonts: use the macOS originals when present, otherwise the bundled/Linux stand-ins.
@@ -184,9 +183,8 @@ def frame(t):
         centered(im, 'Drinks chilling service for every event.', 1005, 38, INK, 'regular')
         d = ImageDraw.Draw(im)
         d.rounded_rectangle((150, 1100, 930, 1220), radius=10, fill=INK)
-        centered(im, WHATSAPP, 1138, 42, WHITE, maxw=720)
-        centered(im, CALLS, 1248, 38, INK)
-        centered(im, WEBSITE, 1312, 52, DEEP)
+        centered(im, CONTACT, 1140, 40, WHITE, maxw=720)
+        centered(im, WEBSITE, 1280, 52, DEEP)
         centered(im, 'Send your date, location and guest count.', 1396, 30, INK, 'regular')
     # Brief clean flash into the white spread and the end card.
     for cut in (12, 19):

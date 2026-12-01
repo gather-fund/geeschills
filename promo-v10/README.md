@@ -5,7 +5,7 @@ Same 24-second vertical video as v9 (1080×1920, 30 fps), reworded so GEES CHILL
 ## What changed from v9
 - Opening caption: "Cooler hire for your event" → "Drinks chilling service for your event".
 - Event list heading: "Cooler hire for" → "We chill the drinks for".
-- End card: "Cooler hire for every event." → "Drinks chilling service for every event.", plus a new "Calls 020 226 2120" line under the WhatsApp number.
+- End card: "Cooler hire for every event." → "Drinks chilling service for every event.", with one "Call or WhatsApp 025 615 6001" line (number updated 1 December 2026).
 
 ## Re-render
 Needs Python 3 with Pillow and numpy, and ffmpeg: `python3 render.py`.
