@@ -2,7 +2,7 @@
 
 **Accounts:** TikTok **@geeschillsgh** · Instagram **@geeschills_**
 **Goal:** WhatsApp enquiries that turn into bookings, especially for December.
-**The ask in every post:** "Send your date, location and guest count to WhatsApp 027 794 6635." You don't post prices; you quote once you know what the customer needs.
+**The ask in every post:** "Send your date, location and guest count to WhatsApp 025 615 6001." You don't post prices; you quote once you know what the customer needs.
 
 ---
 
@@ -14,9 +14,9 @@ Switch both to **Business** accounts (free). This unlocks contact buttons, insig
 |---|---|---|
 | Name field | GEES CHILLS · Drinks Chilling | GEES CHILLS · Drinks Chilling Ghana |
 | Profile picture | `marketing/social/profile.png` | same |
-| Bio | Ice-cold drinks at your event 🧊<br>Accra & beyond · WhatsApp 027 794 6635 | Drinks chilling service for events in Ghana 🧊<br>Weddings · Birthdays · Funerals · Corporate<br>Coolers, ice & setup, done for you<br>👇 WhatsApp for a quote |
-| Link | geeschills.com (add when TikTok allows it) | `wa.me/233277946635` (opens WhatsApp) or geeschills.com |
-| Contact button | Email + phone (020 226 2120) | WhatsApp button (027 794 6635) + Call (020 226 2120) |
+| Bio | Ice-cold drinks at your event 🧊<br>Accra & beyond · WhatsApp 025 615 6001 | Drinks chilling service for events in Ghana 🧊<br>Weddings · Birthdays · Funerals · Corporate<br>Coolers, ice & setup, done for you<br>👇 WhatsApp for a quote |
+| Link | geeschills.com (add when TikTok allows it) | `wa.me/233256156001` (opens WhatsApp) or geeschills.com |
+| Contact button | Email + phone (025 615 6001) | WhatsApp button (025 615 6001) + Call (025 615 6001) |
 | Category | Events / Food & drink | Event service |
 
 The name field is searchable, so "Drinks Chilling" helps people find you. Check the "Accra & beyond" wording matches where you actually deliver.
@@ -60,8 +60,8 @@ Each script lists the hook (first 2 seconds), shots, on-screen text and caption.
 ### Script 1: Meet GEES CHILLS (pin this)
 - **Hook:** Team member next to a full cooler: "You plan the party. We make sure every drink is ice cold."
 - **Shots:** talking to camera → lid opens → hand pulls out a dripping bottle → wide shot of the setup at an event.
-- **Text:** "Ice-cold drinks at your event 🧊" → "Weddings · Birthdays · Funerals · Corporate" → "WhatsApp 027 794 6635".
-- **Caption:** We're GEES CHILLS 🧊 We bring the coolers, the ice and the setup, so every drink at your event stays cold from the first guest to the last. Send your date, location and guest count to 027 794 6635 for a quote.
+- **Text:** "Ice-cold drinks at your event 🧊" → "Weddings · Birthdays · Funerals · Corporate" → "WhatsApp 025 615 6001".
+- **Caption:** We're GEES CHILLS 🧊 We bring the coolers, the ice and the setup, so every drink at your event stays cold from the first guest to the last. Send your date, location and guest count to 025 615 6001 for a quote.
 
 ### Script 2: The sound of cold (no talking)
 - **Hook:** Close-up of ice pouring onto bottles, loud and clean.
@@ -88,7 +88,7 @@ Each script lists the hook (first 2 seconds), shots, on-screen text and caption.
 ### Script 6: How it works in 3 steps
 - **Hook:** Talking to camera: "Booking cold drinks for your event takes 3 messages."
 - **Shots:** talking head with text cards: 1) Send your date, location and guest count. 2) We agree your package and quote. 3) We arrive, chill and collect.
-- **Caption:** It's that easy 🧊 WhatsApp 027 794 6635.
+- **Caption:** It's that easy 🧊 WhatsApp 025 615 6001.
 
 ### Script 7: Things every party host forgets
 - **Hook:** "3 things every Ghanaian party host forgets 👇"
@@ -98,7 +98,7 @@ Each script lists the hook (first 2 seconds), shots, on-screen text and caption.
 ### Script 8: "How much?" reply video
 - **Hook:** Reply to a real comment asking the price (use TikTok's "Reply with video").
 - **Line:** "Every event is different. It depends on your guest count, your drinks and how long the event runs. Send us your date, location and guest count on WhatsApp and we'll send you a quote."
-- **Caption:** Every quote is built around your event 🧊 027 794 6635.
+- **Caption:** Every quote is built around your event 🧊 025 615 6001.
 
 ### Script 9: 5am ice run (behind the scenes)
 - **Hook:** Text "5am. Your event starts at noon. We're already working."
@@ -108,14 +108,14 @@ Each script lists the hook (first 2 seconds), shots, on-screen text and caption.
 ### Script 10: Saturday event recap
 - **Hook:** Best-looking shot from the event, plus text "Saturday's wedding ✨" (add the area, for example "in East Legon").
 - **Shots:** 4–6 clips, 1 second each, cut to the beat: setup, decor, cooler, guests, drinks, couple or host.
-- **Caption:** Thank you [host, with permission] for having us! Planning something? WhatsApp 027 794 6635.
+- **Caption:** Thank you [host, with permission] for having us! Planning something? WhatsApp 025 615 6001.
 - Post every Sunday or Monday after an event, and tag the venue, decorator and planner.
 
 ### Script 11: December is coming
 - **Hook:** Text "December in Ghana is loading… are your drinks ready? 🎄🧊"
 - **Shots:** calendar or phone showing December → quick clips of Christmas parties and weddings → full cooler.
 - **Text:** "Christmas parties · Office parties · Weddings · 31st night"
-- **Caption:** December weekends fill up fast. Send your date, location and guest count to 027 794 6635 to book early.
+- **Caption:** December weekends fill up fast. Send your date, location and guest count to 025 615 6001 to book early.
 - Post a version of this every week in November.
 
 ### Script 12: Funerals (respectful tone)
@@ -126,7 +126,7 @@ Each script lists the hook (first 2 seconds), shots, on-screen text and caption.
 ### Script 13: Office end-of-year party
 - **Hook:** "Your office end-of-year party needs this 👇"
 - **Shots:** corporate setup, branded table, drinks in coolers, team serving.
-- **Caption:** End-of-year parties, launches and staff events. We chill, you celebrate. HR and admin teams: WhatsApp 027 794 6635.
+- **Caption:** End-of-year parties, launches and staff events. We chill, you celebrate. HR and admin teams: WhatsApp 025 615 6001.
 
 ### Script 14: Meet the team
 - **Hook:** "The people behind your cold drinks 👋"
